@@ -65,7 +65,11 @@ This stage explores the use of payment installments on Olist and how they vary b
 ## 🛠️ Tools Used
 - Power BI DAX, Desktop & Service
 - Excel
-- Kaggle (data source)
+
+## Data Source
+
+This dashboard uses the Payment Order Table from the [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), available on Kaggle.
+
 
 ## 👩‍💻 Author
 **Doreen Olu Abara** - Junior Data Analyst with a passion for visual storytelling, stakeholder reporting, and data-driven service improvement.
