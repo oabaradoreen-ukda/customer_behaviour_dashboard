@@ -63,7 +63,7 @@ This stage explores the use of payment installments on Olist and how they vary b
 
 
 ## 🛠️ Tools Used
-- Power BI Desktop & Service
+- Power BI DAX, Desktop & Service
 - Excel
 - Kaggle (data source)
 
