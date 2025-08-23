@@ -19,7 +19,7 @@ This stage explores which payment methods contribute most to total revenue on th
 - Filtered out undefined or irrelevant types
 
 ### 📊 Visualisation
-![Stage One – Payment Value](PaymentType.png)
+![Stage One – Payment Value](Payment%20Type.png)
 
 ### 💡 Insights
 - Credit cards account for the majority of total payment value
