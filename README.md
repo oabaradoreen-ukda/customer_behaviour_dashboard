@@ -7,6 +7,13 @@ This report explores payment trends and order behavior using the **Payment Order
 
 ## 🔍 Analytical Process
 
+This project is broken into three analytical stages:
+1. **Payment Value by Type** – Which methods generate the most revenue?
+2. **Sequential Payments by Type** – How often are multiple payment steps used?
+3. **Installments and Order Behavior** – How do payment types vary across installment plans?
+
+Each stage includes a visual breakdown, methodology, and insights to support marketing and operational decisions.
+
 ## Stage One: Payment Value by Type
 
 This stage explores which payment methods contribute most to total revenue on the Olist platform.
