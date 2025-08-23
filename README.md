@@ -7,35 +7,60 @@ This report explores payment trends and order behavior using the **Payment Order
 
 ## 🔍 Analytical Process
 
-### 1. Data Collection
-- Dataset sourced from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
-- Focused on the **Payment Order Table**
+## Stage One: Payment Value by Type
 
-### 2. Data Processing
-- CSV file converted to Excel format
-- Manual inspection confirmed no duplicates or missing values
+This stage explores which payment methods contribute most to total revenue on the Olist platform.
+
+### 🔍 Steps Taken
+- Extracted data from the Payment Order Table (Kaggle)
+- Converted CSV to Excel and verified data quality
 - Imported into Power BI Desktop
+- Aggregated `payment_value` by `payment_type`
+- Filtered out undefined or irrelevant types
 
-### 3. Data Transformation & Modeling
-- Created new column: `Payment Per Order`
-- Merged with Grouped Order Table
-- Defined one-to-many relationship between tables
-- Applied aggregate functions for deeper insight
+### 📊 Visualisation
+![Stage One – Payment Value](PaymentType.png)
 
-### 4. Visual Design
-- Used bar charts, stacked bars, cards, filters, and slicers
-- Designed a clean, interactive layout
-- Pinned key visuals to a dashboard
+### 💡 Insights
+- Credit cards account for the majority of total payment value
+- Boleto and voucher payments contribute a smaller share of revenue
+- Debit card usage is minimal
 
-### 5. Testing & Publishing
-- Validated slicers, filters, and cross-filtering behavior
-- Published to Power BI Service and shared with team workspace
+- ## Stage Two: Sequential Payments by Type
 
-## 📌 Insights
-See report for detailed findings on:
-- Payment installment behavior
-- Order frequency and payment method trends
-- Customer segmentation opportunities
+This stage analyzes the number of payment steps per order and how they vary by payment method.
+
+### 🔍 Steps Taken
+- Used the `payment_sequential` column to count payment steps
+- Aggregated by `payment_type` to compare behaviour across methods
+- Created a bar chart to visualise frequency of sequential payments
+
+### 📊 Visualisation
+![Stage Two – Sequential Payments](PaymentSequential.png)
+
+### 💡 Insights
+- Vouchers feature prominently in sequential payments, accounting for 13.2% of all payment steps
+- Credit card and debit card payments are less frequent in multi-step transactions
+- Voucher use may indicate installment behavior or promotional incentives
+
+- ## Stage Three: Installments and Order Behavior
+
+This stage explores the use of payment installments on Olist and how they vary by payment type.
+
+### 🔍 Steps Taken
+- Aggregated `order_id` by `payment_installments` and `payment_type`
+- Filtered and grouped data to focus on relevant installment behaviors
+- Created a stacked bar chart to visualise proportion of installments by payment method
+
+### 📊 Visualisation
+![Stage Three – Installments by Type](PaymentInstallments.png)
+
+### 💡 Insights
+- Vouchers are more common in one-shot payments compared to credit cards
+- Credit cards designed for structured installment plans
+- Strong potential for using vouchers as a marketing lever to boost spending
+
+
 
 ## 🛠️ Tools Used
 - Power BI Desktop & Service
