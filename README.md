@@ -36,7 +36,7 @@ This stage analyzes the number of payment steps per order and how they vary by p
 - Created a bar chart to visualise frequency of sequential payments
 
 ### 📊 Visualisation
-![Stage Two – Sequential Payments](PaymentSequential.png)
+![Stage Two – Sequential Payments](Payment%20Sequential.png)
 
 ### 💡 Insights
 - Vouchers feature prominently in sequential payments, accounting for 13.2% of all payment steps
@@ -53,7 +53,7 @@ This stage explores the use of payment installments on Olist and how they vary b
 - Created a stacked bar chart to visualise proportion of installments by payment method
 
 ### 📊 Visualisation
-![Stage Three – Installments by Type](PaymentInstallments.png)
+![Stage Three – Installments by Type](Payment%20Installments.png)
 
 ### 💡 Insights
 - Vouchers are more common in one-shot payments compared to credit cards
