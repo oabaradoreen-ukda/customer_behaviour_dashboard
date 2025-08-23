@@ -3,7 +3,7 @@ An interactive dashboard analysing payment behaviour on Olist, a Brazilian eComm
 
 ## 📊 Project Overview
 
-This report explores payment trends and order behavior using the **Payment Order Table** from Olist. The goal was to understand how customers pay, how many installments are used, and what patterns emerge across orders.
+This report explores payment trends and order behaviour using the **Payment Order Table** from Olist. The goal was to understand how customers pay, how many installments are used, and what patterns emerge across orders.
 
 ## 🔍 Analytical Process
 
